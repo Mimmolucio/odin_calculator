@@ -21,6 +21,7 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: space-between;
 }
 
 #display {
@@ -41,17 +42,33 @@ body {
 
 #buttons {
     display: flex;
+    justify-content: center;
+    margin-bottom: 60px;
+    
 }
 
 #numbers {
     display: flex;
     flex-wrap: wrap;
+    gap: 3px;
+    justify-content: center;
+    align-content: center;
+}
+
+#operators {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-content: flex-start;
+    gap: 3px;
 }
 
 button {
-    height: 65px;
-    width: 75px;
+    height: 60px;
+    width: 60px;
     border-style: solid;
     border-width: 3px;
     border-radius: 10px;
+    font-size: 25px;
+    font-weight: bold;
 }
