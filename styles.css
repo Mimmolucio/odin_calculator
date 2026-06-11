@@ -18,6 +18,9 @@ body {
     border-width: 3px;
     border-radius: 15px;
     background-color: goldenrod;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 #display {
@@ -27,4 +30,11 @@ body {
     border-style: solid;
     border-radius: 10px;
     border-width: 3px;
+    font-family: "Orbitron";
+    font-size: 30px;
+    margin-top: 30px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-right: 10px;
 }
