@@ -10,3 +10,21 @@ body {
     align-items: center;
     justify-content: center;
 }
+
+#calculator {
+    height: 500px;
+    width: 350px;
+    border-style: solid;
+    border-width: 3px;
+    border-radius: 15px;
+    background-color: goldenrod;
+}
+
+#display {
+    height: 45px;
+    width: 300px;
+    background-color: gray;
+    border-style: solid;
+    border-radius: 10px;
+    border-width: 3px;
+}
