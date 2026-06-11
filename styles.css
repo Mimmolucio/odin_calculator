@@ -38,3 +38,20 @@ body {
     align-items: center;
     padding-right: 10px;
 }
+
+#buttons {
+    display: flex;
+}
+
+#numbers {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+button {
+    height: 65px;
+    width: 75px;
+    border-style: solid;
+    border-width: 3px;
+    border-radius: 10px;
+}
